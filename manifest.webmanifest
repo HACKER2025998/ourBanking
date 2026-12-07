@@ -1,0 +1,13 @@
+{
+  "name": "Tandem — Save together",
+  "short_name": "Tandem",
+  "description": "A shared savings journal for two.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#174e3b",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
