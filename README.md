@@ -1,6 +1,6 @@
 # Tandem — Save together
 
-A responsive installable PWA in English and French for two people to keep a shared cash-savings journal. It includes email accounts, one private two-member savings space, live updates, XOF/EUR display, contributions, weekly calendar, project wallets and goals, expenses, transfers, activity history, and planned purchases.
+A responsive installable PWA in English and French for two people to keep a shared cash-savings journal. It includes email accounts, one private two-member savings space, live updates, per-member contribution totals, editable and removable transactions, XOF/EUR display, weekly calendar, project wallets and goals, expenses, transfers, and planned purchases.
 
 ## Connect the live backend
 
